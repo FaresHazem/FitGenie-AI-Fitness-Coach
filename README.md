@@ -1,11 +1,9 @@
-# FitGenie README.md
-
 # **FitGenie – AI-Powered Personal Fitness Coach 🏋️‍♂️🤖**
+Your 24/7 adaptive multimodal AI fitness coach powered by a coordinated multi-agent system.
 
 <p align="center">
   <img src="thumbnail.png" alt="FitGenie Thumbnail" width="600" />
-</p>**
-Your 24/7 adaptive multimodal AI fitness coach powered by a coordinated multi-agent system.
+</p>
 
 📌 **Kaggle Notebook:**  
 https://www.kaggle.com/code/fareshazem/fitgenie-ai-powered-personal-fitness-coach
