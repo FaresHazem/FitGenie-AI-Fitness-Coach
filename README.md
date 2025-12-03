@@ -8,6 +8,9 @@ Your 24/7 adaptive multimodal AI fitness coach powered by a coordinated multi-ag
 📌 **Kaggle Notebook:**  
 https://www.kaggle.com/code/fareshazem/fitgenie-ai-powered-personal-fitness-coach
 
+📺 **YouTube Video:**  
+https://youtu.be/HAs8oHnLQFc
+
 ---
 
 # **Overview**
