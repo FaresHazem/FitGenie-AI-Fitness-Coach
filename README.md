@@ -60,8 +60,8 @@ FitGenie is built with **six coordinated agents**, each with defined responsibil
      ┌───────────────────────┼────────────────────────┐
      │                       │                        │
 ┌──────────────┐     ┌──────────────┐        ┌─────────────────┐
-│ Weekly Plan   │     │ YouTube Video │        │ Nutrition Agent │
-│ Agent         │     │ Search Agent  │        │ (Macros/Calories│
+│ Weekly Plan  │     │ YouTube Video│        │ Nutrition Agent │
+│ Agent        │     │ Search Agent │        │ (Macros/Calories│
 └──────────────┘     └──────────────┘        └─────────────────┘
      │                       │                        │
      └───────────────────────┼────────────────────────┘
@@ -69,8 +69,8 @@ FitGenie is built with **six coordinated agents**, each with defined responsibil
           ┌──────────────────┴───────────────────┐
           │                                      │
 ┌──────────────────┐                     ┌───────────────────┐
-│ Progress Memory   │                     │ Weekly Review     │
-│ Agent             │                     │ Agent             │
+│ Progress Memory  │                     │ Weekly Review     │
+│ Agent            │                     │ Agent             │
 └──────────────────┘                     └───────────────────┘
 ```
 
